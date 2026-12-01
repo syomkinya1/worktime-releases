@@ -102,6 +102,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.5",
+          "buildVersion": "5",
+          "date": "2026-12-01T06:35:18Z",
+          "localizedDescription": "Новый дизайн «Студия»: живая волна, поиск, группы по дням, обрезка с волной и точной подгонкой. Кнопка действия: на iOS 18 одно касание «Открыть», чтобы начать запись; отдельная команда «Запись (открыть)». Журнал можно отправить файлом в Избранное.",
+          "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/rec-v0.5/Recorder.ipa",
+          "size": 27236708,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.4",
           "buildVersion": "4",
           "date": "2026-11-20T15:21:33Z",
@@ -138,11 +147,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.4",
-      "versionDate": "2026-11-20T15:21:33Z",
-      "versionDescription": "Кнопка: запись в фоне не отменяется, если Live Activity выключены; повтор при первом запуске; проверка, что звук реально пишется",
-      "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/rec-v0.4/Recorder.ipa",
-      "size": 26362184
+      "version": "0.5",
+      "versionDate": "2026-12-01T06:35:18Z",
+      "versionDescription": "Новый дизайн «Студия»: живая волна, поиск, группы по дням, обрезка с волной и точной подгонкой. Кнопка действия: на iOS 18 одно касание «Открыть», чтобы начать запись; отдельная команда «Запись (открыть)». Журнал можно отправить файлом в Избранное.",
+      "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/rec-v0.5/Recorder.ipa",
+      "size": 27236708
     },
     {
       "name": "Календарь удачи",
