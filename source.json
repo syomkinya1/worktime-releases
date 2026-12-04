@@ -187,6 +187,32 @@
       "versionDescription": "Первая версия: сегодня, месяц, день, луна по часам, книга, хорошие и плохие дни, настройки, легенда, виджеты, утреннее уведомление",
       "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/luck-v1.0/LuckCalendar.ipa",
       "size": 2859497
+    },
+    {
+      "name": "Бюджет",
+      "bundleIdentifier": "com.semkin.budget",
+      "developerName": "Сёмкин",
+      "subtitle": "Лимит на день, платежи и план погашения долгов",
+      "localizedDescription": "Лимит трат на день до зарплаты, календарь платежей, план погашения долгов и траты по категориям. Данные — файлом из выписок банков.",
+      "iconURL": "https://raw.githubusercontent.com/syomkinya1/worktime-releases/main/budget-icon.png",
+      "tintColor": "#3EDB8F",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T10:52:00Z",
+          "localizedDescription": "Первая версия: лимит на день, платежи, план погашения долгов, траты по категориям",
+          "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/budget-v1.0/Budget.ipa",
+          "size": 386747,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-04T10:52:00Z",
+      "versionDescription": "Первая версия: лимит на день, платежи, план погашения долгов, траты по категориям",
+      "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/budget-v1.0/Budget.ipa",
+      "size": 386747
     }
   ],
   "news": []
