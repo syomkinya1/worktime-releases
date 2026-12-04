@@ -14,12 +14,21 @@
       "iconURL": "https://raw.githubusercontent.com/syomkinya1/worktime-releases/main/icon.png",
       "tintColor": "#2A5BD7",
       "screenshotURLs": [],
-      "version": "2.0",
-      "versionDate": "2026-12-01T06:13:49Z",
-      "versionDescription": "2.0: новый дизайн «Турникет» — кольцо дня и «Проход» на главном, календарь месяца, лента дня, «Деньги» с лестницей ставок и выплатами, экран отпуска с выходами за отгулы. Ставка по умолчанию — вниз до 0,1",
-      "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/v2.0/WorkTime.ipa",
-      "size": 729442,
+      "version": "2.1",
+      "versionDate": "2026-12-04T09:38:15Z",
+      "versionDescription": "2.1: «Деньги» показывают реальные выплаты по выписке с датами зачисления вместо оценки; история всех выплат; отпускные и больничное отдельно; импорт строк «выплата;дата;сумма;вид;за месяц»",
+      "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/v2.1/WorkTime.ipa",
+      "size": 774876,
       "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "10",
+          "date": "2026-12-04T09:38:15Z",
+          "localizedDescription": "2.1: «Деньги» показывают реальные выплаты по выписке с датами зачисления вместо оценки; история всех выплат; отпускные и больничное отдельно; импорт строк «выплата;дата;сумма;вид;за месяц»",
+          "downloadURL": "https://github.com/syomkinya1/worktime-releases/releases/download/v2.1/WorkTime.ipa",
+          "size": 774876,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0",
           "buildVersion": "9",
